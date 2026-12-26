@@ -43,7 +43,7 @@ function App() {
   return (
     <>
       {!isLoaded && <LoadingScreen onComplete={() => setIsLoaded(true)} />}
-      <div className={`noise-overlay min-h-screen bg-black relative ${!isLoaded ? 'opacity-0' : 'opacity-100'} transition-opacity duration-500`}>
+      <div aria-hidden={!isLoaded} inert={!isLoaded} className={`noise-overlay min-h-screen bg-black relative ${!isLoaded ? 'opacity-0' : 'opacity-100'} transition-opacity duration-500`}>
         <AnimatedBackground />
         <CustomCursor />
         <Router>
