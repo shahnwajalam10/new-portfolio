@@ -8,9 +8,11 @@ import Skill from "./Skill";
 import Github from "./Github";
 import { motion } from "framer-motion";
 
+const MotionContainer = motion.div;
+
 const Home = () => {
   return (
-    <motion.div
+    <MotionContainer
       initial={{ opacity: 0 }}
       animate={{ opacity: 1 }}
       transition={{ duration: 0.5 }}
@@ -19,11 +21,11 @@ const Home = () => {
       <About />
       <Experience />
       <Skill />
-      <Project />
       <Education />
+      <Project />
       <Github />
       <Contact />
-    </motion.div>
+    </MotionContainer>
   );
 };
 
