@@ -1,4 +1,4 @@
-import { Download, MapPin, Mail } from "lucide-react"
+import { Download, Mail, MapPin, MoveUpRight, Sparkles } from "lucide-react"
 const skillGroups = [
   ["Frontend", ["React", "Next.js", "TypeScript", "JavaScript", "Tailwind"]],
   ["Backend", ["Node.js", "Express", "REST APIs", "GraphQL", "JWT"]],
@@ -16,26 +16,28 @@ export default function About() {
         </div>
 
         <div className="about-grid">
-          <div className="profile-panel">
-            <div className="profile-index">SA / 01</div>
-            <img src="/profile_pic.png" alt="Shahnwaj Alam" />
-            <div className="profile-status"><i /> Available for work</div>
-          </div>
-
           <div className="about-copy">
             <p className="about-lead">
               I am a full-stack developer focused on creating <strong>fast, thoughtful</strong> experiences where strong engineering meets expressive design.
             </p>
+          </div>
+
+          <aside className="about-aside">
+            <div className="about-availability">
+              <span><i /> Available for work</span>
+              <Sparkles size={18} aria-hidden="true" />
+            </div>
             <div className="about-meta">
               <span><MapPin size={15} /> Bengaluru, India</span>
               <a href="mailto:shahnwajalam10@gmail.com"><Mail size={15} /> shahnwajalam10@gmail.com</a>
             </div>
             <a className="lime-button" href="/shahnwaj_alam_resume.pdf" target="_blank" rel="noreferrer">
-              <Download size={17} /> Download resume
+              <Download size={17} /> Download resume <MoveUpRight size={15} />
             </a>
-          </div>
+          </aside>
         </div>
 
+        <div className="subsection-label"><Sparkles size={16} /> Technical toolkit</div>
         <div className="skill-index">
           {skillGroups.map(([name, skills]) => (
             <div className="skill-index-row" key={name}>
